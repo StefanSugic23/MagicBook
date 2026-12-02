@@ -9,6 +9,25 @@
 <body>
     <h1>Magical Library</h1>
     
-    <ul id="books">Laddar böcker....</div>
+    <ul id="books">Laddar böcker....</ul>
+
+    <form id="book-form">
+        <input id="name" placeholder="Name" required/>
+        <input id="category" placeholder="Category" required/>
+        <input id="author" placeholder="Author" required/>
+        <input  id="pages" type="number" placeholder="Number of pages" required />
+        <button type="submit">Add book</button>
+        <p id="message"></p>
+    </form>
+
+    <form id="delete-book">
+        <input id="bookId" placeholder="Enter Book ID" required>
+        <button type="submit">Delete book</button>
+        <p id="errorMessage"></p>
+    </form>
+    <br>
+
+    <ul id="loans">Laddar loans...</ul>
+
 </body>
 </html>
